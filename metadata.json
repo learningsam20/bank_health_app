@@ -1,0 +1,6 @@
+{
+  "name": "Aarohan AI: MSME Financial Health Card",
+  "description": "Multi-agent alternate-data credit intelligence platform for NTC and NTB MSMEs, computing dynamic financial health scores from GST, UPI, AA, and EPFO feeds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
